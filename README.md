@@ -18,8 +18,8 @@ A Successive Approximation Register (SAR) Analog-to-Digital Converter digital co
 
 ## Repository Contents
 - `sar_adc.v` — Behavioral RTL module for the 4-bit SAR ADC controller.
-- `simple_sar_4bit_tb.v` — Self-checking testbench simulating comparator feedback and clock cycles.
-- `sar_schematic.png` — Gate/RTL-level synthesized schematic diagram.
+- `sar_adc_tb.v` — Self-checking testbench simulating comparator feedback and clock cycles.
+- `Screenshot 2026-12-15225055.png` — Gate/RTL-level synthesized schematic diagram.
 
 ## Tools & Simulation Workflow
 - **Editor & Compiler:** VS Code with Icarus Verilog (`iverilog` / `vvp`)
